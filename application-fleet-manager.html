@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply - Fleet Manager | FreshFlow Logistics</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand"><i class="fas fa-truck-moving"></i> <span>FreshFlow Logistics</span></div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="careers.html" class="nav-link active">Careers</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="track.html" class="nav-linkk btn-primary">Track Shipment</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Application - Fleet Manager</h1>
+      <p>Help FreshFlow Logistics manage fleet performance, safety, and vehicle maintenance.</p>
+    </div>
+  </section>
+
+  <!-- Job Description -->
+  <section class="services">
+    <div class="container">
+      <h2 class="section-title">Job Description</h2>
+      <p>The Fleet Manager will oversee the company’s fleet operations, ensuring vehicles are maintained, safe, and compliant with regulations.</p>
+      <ul>
+        <li>Manage and schedule fleet maintenance</li>
+        <li>Ensure compliance with safety standards</li>
+        <li>Oversee driver performance</li>
+        <li>Report on fleet utilization and costs</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Application Form -->
+  <section class="contact">
+    <div class="container">
+      <h2 class="section-title">Apply Now</h2>
+      <form class="contact-form" id="applicationFormFleet">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Full Name" required>
+          <input type="email" name="email" placeholder="Email Address" required>
+        </div>
+        <div class="form-row">
+          <input type="tel" name="phone" placeholder="Phone Number" required>
+          <input type="text" name="location" placeholder="Current Location" required>
+        </div>
+        <div class="form-row">
+          <input type="file" name="resume" required>
+          <input type="file" name="coverLetter">
+        </div>
+        <textarea name="message" rows="6" placeholder="Why do you want to work as a Fleet Manager with us?" required></textarea>
+        <button type="submit" class="btn btn-primary">Submit Application</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 FreshFlow Logistics. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
